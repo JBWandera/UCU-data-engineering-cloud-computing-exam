@@ -4,7 +4,7 @@ Uganda Christian University, MSc Data Science and Analytics.
 Data Engineering and Cloud Computing, Advent 2026 project based examination.
 Bwire Jude Wandera (Reg No S25M19/025, Student No B35390).
 
-The technical report (UCU answer script) is in [`report/`](report/).
+The technical report (UCU answer script) is in [`report/`](report/): [PDF](report/B35390_Data_Engineering_and_Cloud_Computing_Answer_Script.pdf) and Word.
 
 Local simulation of a cloud data platform for the National Agricultural Research
 Organisation case study: offline collection in five districts, central
@@ -52,7 +52,7 @@ The tests also run automatically on GitHub Actions on every push
 | `tests/test_pipeline.py` | unit and end to end tests |
 | `docs/diagrams/` | architecture, data flow, ERD and sync diagrams (Graphviz source and PNG) |
 | `outputs/` | everything the pipeline writes: edge devices, lake zones, warehouse, quality reports, indicators, figures, dashboard screenshots, dashboard, logs (including the runs and test results from the student's computer) |
-| `report/` | the technical report as a Word answer script, plus a PDF preview |
+| `report/` | the technical report (UCU answer script) as PDF (submitted version) and Word |
 | `Dockerfile`, `.github/workflows/tests.yml` | container build and continuous integration |
 
 ## Pipeline stages
