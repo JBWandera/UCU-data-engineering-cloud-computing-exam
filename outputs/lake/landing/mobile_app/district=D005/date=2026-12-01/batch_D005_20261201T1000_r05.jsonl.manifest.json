@@ -1,0 +1,9 @@
+{
+  "key": "mobile_app/district=D005/date=2026-12-01/batch_D005_20261201T1000_r05.jsonl",
+  "bytes": 18728,
+  "records": 50,
+  "sha256": "86fc2a1871d4f37d48944e89fbd6491d01d084309c6ff756f9ceb233b7b254fd",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "device_district": "D005",
+  "round": 5
+}

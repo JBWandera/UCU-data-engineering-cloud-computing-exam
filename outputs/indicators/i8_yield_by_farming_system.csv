@@ -1,0 +1,25 @@
+crop_name,farming_system,weighted_yield_kg_ha,records
+Banana,Irrigated,9528.1,57
+Banana,Rain-fed,9044.3,48
+Banana,Mixed,8942.6,39
+Beans,Rain-fed,934.1,47
+Beans,Irrigated,843.6,49
+Beans,Mixed,839.3,49
+Cassava,Irrigated,8569.0,49
+Cassava,Mixed,8106.3,44
+Cassava,Rain-fed,7662.6,52
+Coffee,Irrigated,707.3,47
+Coffee,Mixed,698.1,44
+Coffee,Rain-fed,669.0,36
+Groundnuts,Mixed,808.2,46
+Groundnuts,Rain-fed,793.4,49
+Groundnuts,Irrigated,769.0,48
+Maize,Rain-fed,1762.9,44
+Maize,Irrigated,1743.5,50
+Maize,Mixed,1663.5,47
+Rice,Mixed,2422.3,46
+Rice,Irrigated,2384.4,60
+Rice,Rain-fed,2162.1,49
+Sweet potatoes,Irrigated,7080.5,55
+Sweet potatoes,Rain-fed,6604.4,46
+Sweet potatoes,Mixed,6451.2,42

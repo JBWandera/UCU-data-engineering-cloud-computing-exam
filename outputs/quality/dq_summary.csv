@@ -1,0 +1,14 @@
+entity,rule_id,action,rule,rows_affected
+farmer,FR02,fix,district_id must exist in the district reference; resolved from the district register when possible,1
+farmer,FR03,fix,"age must be between 18 and 100; resolved from the district register, otherwise set to NULL",1
+farmer,FR04,fix,"phone must be 10 digits starting 07; resolved from the district register, otherwise set to NULL",1
+farmer,FR05,fix,name trimmed and put in title case,1
+market_price,MP01,reject,price date must be a valid calendar date,1
+market_price,MP02,reject,"price must be positive and below 100,000 UGX/kg",1
+market_price,MP03,reject,district_id must exist in the district reference,1
+production,PR01,reject,crop_id must exist in the crop reference,1
+production,PR02,reject,planted area must be greater than zero,1
+production,PR08,warn,"harvest year is earlier than the season year, or more than one year after it",302
+production,PR09,warn,total planted area for the farm and season exceeds farm area (possible intercropping or double counting),192
+weather,WE01,nullify,temperature must be between 5 and 45 C,1
+weather,WE02,nullify,rainfall must be between 0 and 400 mm,1

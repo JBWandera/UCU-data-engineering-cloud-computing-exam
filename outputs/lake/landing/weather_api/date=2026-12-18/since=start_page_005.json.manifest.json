@@ -1,0 +1,8 @@
+{
+  "key": "weather_api/date=2026-12-18/since=start_page_005.json",
+  "bytes": 5133,
+  "records": 20,
+  "sha256": "7f45bd77813d1efbfc6d84919ed951d0a6fadfb22958cf4dddaf57c18a34892d",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "channel": "weather_api"
+}

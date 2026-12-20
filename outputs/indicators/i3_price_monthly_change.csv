@@ -1,0 +1,481 @@
+district_name,crop_name,year_month,avg_price_ugx_kg,mom_change_pct,n_obs
+Gulu,Banana,2025-01,786.0,,5
+Gulu,Banana,2025-02,791.0,0.62,4
+Gulu,Banana,2025-03,809.0,2.24,4
+Gulu,Banana,2025-04,829.0,2.42,5
+Gulu,Banana,2025-05,760.0,-8.34,4
+Gulu,Banana,2025-06,748.0,-1.48,4
+Gulu,Banana,2025-07,763.0,1.94,5
+Gulu,Banana,2025-08,781.0,2.35,4
+Gulu,Banana,2025-09,799.0,2.37,4
+Gulu,Banana,2025-10,777.0,-2.76,5
+Gulu,Banana,2025-11,795.0,2.23,4
+Gulu,Banana,2025-12,864.0,8.72,4
+Masaka,Banana,2025-01,717.0,,5
+Masaka,Banana,2025-02,800.0,11.54,4
+Masaka,Banana,2025-03,715.0,-10.63,4
+Masaka,Banana,2025-04,690.0,-3.41,5
+Masaka,Banana,2025-05,749.0,8.52,4
+Masaka,Banana,2025-06,695.0,-7.21,4
+Masaka,Banana,2025-07,708.0,1.89,5
+Masaka,Banana,2025-08,705.0,-0.48,4
+Masaka,Banana,2025-09,725.0,2.8,4
+Masaka,Banana,2025-10,710.0,-2.06,5
+Masaka,Banana,2025-11,720.0,1.37,4
+Masaka,Banana,2025-12,755.0,4.86,4
+Mbale,Banana,2025-01,671.0,,5
+Mbale,Banana,2025-02,639.0,-4.75,4
+Mbale,Banana,2025-03,709.0,10.96,4
+Mbale,Banana,2025-04,714.0,0.77,5
+Mbale,Banana,2025-05,652.0,-8.78,4
+Mbale,Banana,2025-06,672.0,3.07,4
+Mbale,Banana,2025-07,675.0,0.58,5
+Mbale,Banana,2025-08,675.0,-0.1,4
+Mbale,Banana,2025-09,665.0,-1.41,4
+Mbale,Banana,2025-10,733.0,10.18,5
+Mbale,Banana,2025-11,662.0,-9.72,4
+Mbale,Banana,2025-12,716.0,8.16,4
+Mbarara,Banana,2025-01,791.0,,5
+Mbarara,Banana,2025-02,748.0,-5.49,4
+Mbarara,Banana,2025-03,784.0,4.85,4
+Mbarara,Banana,2025-04,747.0,-4.74,5
+Mbarara,Banana,2025-05,810.0,8.4,4
+Mbarara,Banana,2025-06,682.0,-15.75,4
+Mbarara,Banana,2025-07,748.0,9.68,5
+Mbarara,Banana,2025-08,738.0,-1.37,4
+Mbarara,Banana,2025-09,738.0,0.07,4
+Mbarara,Banana,2025-10,738.0,-0.03,5
+Mbarara,Banana,2025-11,807.0,9.35,4
+Mbarara,Banana,2025-12,759.0,-5.98,4
+Wakiso,Banana,2025-01,862.0,,5
+Wakiso,Banana,2025-02,813.0,-5.73,4
+Wakiso,Banana,2025-03,853.0,4.89,4
+Wakiso,Banana,2025-04,803.0,-5.79,5
+Wakiso,Banana,2025-05,808.0,0.51,4
+Wakiso,Banana,2025-06,863.0,6.87,4
+Wakiso,Banana,2025-07,845.0,-2.11,5
+Wakiso,Banana,2025-08,845.0,0.05,4
+Wakiso,Banana,2025-09,814.0,-3.76,4
+Wakiso,Banana,2025-10,904.0,11.17,5
+Wakiso,Banana,2025-11,861.0,-4.8,4
+Wakiso,Banana,2025-12,863.0,0.26,4
+Gulu,Beans,2025-01,3110.0,,5
+Gulu,Beans,2025-02,2934.0,-5.68,4
+Gulu,Beans,2025-03,3006.0,2.45,4
+Gulu,Beans,2025-04,3241.0,7.82,5
+Gulu,Beans,2025-05,3337.0,2.98,4
+Gulu,Beans,2025-06,3452.0,3.45,4
+Gulu,Beans,2025-07,3249.0,-5.9,5
+Gulu,Beans,2025-08,2758.0,-15.09,4
+Gulu,Beans,2025-09,3233.0,17.2,4
+Gulu,Beans,2025-10,3187.0,-1.42,5
+Gulu,Beans,2025-11,3172.0,-0.49,4
+Gulu,Beans,2025-12,2983.0,-5.96,4
+Masaka,Beans,2025-01,2836.0,,5
+Masaka,Beans,2025-02,2957.0,4.26,4
+Masaka,Beans,2025-03,2968.0,0.36,4
+Masaka,Beans,2025-04,2807.0,-5.42,5
+Masaka,Beans,2025-05,2912.0,3.74,4
+Masaka,Beans,2025-06,3077.0,5.66,4
+Masaka,Beans,2025-07,2726.0,-11.39,5
+Masaka,Beans,2025-08,2827.0,3.71,4
+Masaka,Beans,2025-09,2886.0,2.08,4
+Masaka,Beans,2025-10,2605.0,-9.74,5
+Masaka,Beans,2025-11,3022.0,16.02,4
+Masaka,Beans,2025-12,3018.0,-0.13,4
+Mbale,Beans,2025-01,2714.0,,5
+Mbale,Beans,2025-02,2836.0,4.47,4
+Mbale,Beans,2025-03,2731.0,-3.69,4
+Mbale,Beans,2025-04,2983.0,9.24,5
+Mbale,Beans,2025-05,2716.0,-8.96,4
+Mbale,Beans,2025-06,2784.0,2.5,4
+Mbale,Beans,2025-07,2995.0,7.58,5
+Mbale,Beans,2025-08,2763.0,-7.75,4
+Mbale,Beans,2025-09,2536.0,-8.23,4
+Mbale,Beans,2025-10,2788.0,9.97,5
+Mbale,Beans,2025-11,2497.0,-10.45,4
+Mbale,Beans,2025-12,2741.0,9.76,4
+Mbarara,Beans,2025-01,2952.0,,5
+Mbarara,Beans,2025-02,3415.0,15.68,4
+Mbarara,Beans,2025-03,2960.0,-13.32,4
+Mbarara,Beans,2025-04,3101.0,4.77,5
+Mbarara,Beans,2025-05,2862.0,-7.69,4
+Mbarara,Beans,2025-06,3083.0,7.72,4
+Mbarara,Beans,2025-07,2851.0,-7.53,5
+Mbarara,Beans,2025-08,3040.0,6.61,4
+Mbarara,Beans,2025-09,3039.0,-0.01,4
+Mbarara,Beans,2025-10,2850.0,-6.24,5
+Mbarara,Beans,2025-11,3180.0,11.58,4
+Mbarara,Beans,2025-12,2844.0,-10.57,4
+Wakiso,Beans,2025-01,3249.0,,5
+Wakiso,Beans,2025-02,3524.0,8.46,4
+Wakiso,Beans,2025-03,3370.0,-4.38,4
+Wakiso,Beans,2025-04,3245.0,-3.69,5
+Wakiso,Beans,2025-05,3338.0,2.84,4
+Wakiso,Beans,2025-06,3148.0,-5.67,4
+Wakiso,Beans,2025-07,3370.0,7.04,5
+Wakiso,Beans,2025-08,3186.0,-5.46,4
+Wakiso,Beans,2025-09,3556.0,11.61,4
+Wakiso,Beans,2025-10,3312.0,-6.84,5
+Wakiso,Beans,2025-11,3531.0,6.59,4
+Wakiso,Beans,2025-12,3073.0,-12.97,4
+Gulu,Cassava,2025-01,1041.0,,5
+Gulu,Cassava,2025-02,1028.0,-1.29,4
+Gulu,Cassava,2025-03,971.0,-5.5,4
+Gulu,Cassava,2025-04,1005.0,3.47,5
+Gulu,Cassava,2025-05,1031.0,2.59,4
+Gulu,Cassava,2025-06,960.0,-6.94,4
+Gulu,Cassava,2025-07,1007.0,4.95,5
+Gulu,Cassava,2025-08,1026.0,1.86,4
+Gulu,Cassava,2025-09,1086.0,5.85,4
+Gulu,Cassava,2025-10,957.0,-11.88,5
+Gulu,Cassava,2025-11,1075.0,12.3,4
+Gulu,Cassava,2025-12,968.0,-9.96,4
+Masaka,Cassava,2025-01,978.0,,4
+Masaka,Cassava,2025-02,782.0,-19.97,4
+Masaka,Cassava,2025-03,939.0,19.97,4
+Masaka,Cassava,2025-04,906.0,-3.51,5
+Masaka,Cassava,2025-05,965.0,6.5,4
+Masaka,Cassava,2025-06,950.0,-1.56,4
+Masaka,Cassava,2025-07,1007.0,6.08,5
+Masaka,Cassava,2025-08,948.0,-5.93,4
+Masaka,Cassava,2025-09,875.0,-7.7,4
+Masaka,Cassava,2025-10,921.0,5.36,5
+Masaka,Cassava,2025-11,918.0,-0.37,4
+Masaka,Cassava,2025-12,972.0,5.91,4
+Mbale,Cassava,2025-01,947.0,,5
+Mbale,Cassava,2025-02,858.0,-9.41,4
+Mbale,Cassava,2025-03,945.0,10.2,4
+Mbale,Cassava,2025-04,961.0,1.65,5
+Mbale,Cassava,2025-05,909.0,-5.44,4
+Mbale,Cassava,2025-06,822.0,-9.52,4
+Mbale,Cassava,2025-07,853.0,3.75,5
+Mbale,Cassava,2025-08,929.0,8.96,4
+Mbale,Cassava,2025-09,853.0,-8.26,4
+Mbale,Cassava,2025-10,927.0,8.74,5
+Mbale,Cassava,2025-11,968.0,4.42,4
+Mbale,Cassava,2025-12,839.0,-13.33,4
+Mbarara,Cassava,2025-01,932.0,,5
+Mbarara,Cassava,2025-02,1023.0,9.73,4
+Mbarara,Cassava,2025-03,973.0,-4.87,4
+Mbarara,Cassava,2025-04,995.0,2.31,5
+Mbarara,Cassava,2025-05,984.0,-1.1,4
+Mbarara,Cassava,2025-06,992.0,0.74,4
+Mbarara,Cassava,2025-07,951.0,-4.13,5
+Mbarara,Cassava,2025-08,1002.0,5.38,4
+Mbarara,Cassava,2025-09,976.0,-2.6,4
+Mbarara,Cassava,2025-10,946.0,-3.07,5
+Mbarara,Cassava,2025-11,1081.0,14.24,4
+Mbarara,Cassava,2025-12,1029.0,-4.79,4
+Wakiso,Cassava,2025-01,1041.0,,5
+Wakiso,Cassava,2025-02,1014.0,-2.58,4
+Wakiso,Cassava,2025-03,1081.0,6.61,4
+Wakiso,Cassava,2025-04,1174.0,8.59,5
+Wakiso,Cassava,2025-05,977.0,-16.75,4
+Wakiso,Cassava,2025-06,1093.0,11.87,4
+Wakiso,Cassava,2025-07,1055.0,-3.51,5
+Wakiso,Cassava,2025-08,1021.0,-3.21,4
+Wakiso,Cassava,2025-09,1045.0,2.4,4
+Wakiso,Cassava,2025-10,1097.0,4.95,5
+Wakiso,Cassava,2025-11,1021.0,-6.93,4
+Wakiso,Cassava,2025-12,1119.0,9.62,4
+Gulu,Coffee,2025-01,9290.0,,5
+Gulu,Coffee,2025-02,8585.0,-7.59,4
+Gulu,Coffee,2025-03,9518.0,10.87,4
+Gulu,Coffee,2025-04,9801.0,2.97,5
+Gulu,Coffee,2025-05,10264.0,4.73,4
+Gulu,Coffee,2025-06,9251.0,-9.86,4
+Gulu,Coffee,2025-07,9211.0,-0.43,5
+Gulu,Coffee,2025-08,10210.0,10.85,4
+Gulu,Coffee,2025-09,9757.0,-4.44,4
+Gulu,Coffee,2025-10,9864.0,1.09,5
+Gulu,Coffee,2025-11,9583.0,-2.85,4
+Gulu,Coffee,2025-12,9752.0,1.77,4
+Masaka,Coffee,2025-01,8587.0,,5
+Masaka,Coffee,2025-02,8822.0,2.74,4
+Masaka,Coffee,2025-03,8315.0,-5.74,4
+Masaka,Coffee,2025-04,8321.0,0.07,5
+Masaka,Coffee,2025-05,8751.0,5.17,4
+Masaka,Coffee,2025-06,8021.0,-8.34,4
+Masaka,Coffee,2025-07,8492.0,5.87,5
+Masaka,Coffee,2025-08,8464.0,-0.33,4
+Masaka,Coffee,2025-09,8408.0,-0.66,4
+Masaka,Coffee,2025-10,8926.0,6.16,5
+Masaka,Coffee,2025-11,8571.0,-3.98,4
+Masaka,Coffee,2025-12,8973.0,4.7,4
+Mbale,Coffee,2025-01,8141.0,,5
+Mbale,Coffee,2025-02,7520.0,-7.63,4
+Mbale,Coffee,2025-03,8101.0,7.73,4
+Mbale,Coffee,2025-04,7823.0,-3.43,5
+Mbale,Coffee,2025-05,7983.0,2.05,4
+Mbale,Coffee,2025-06,8221.0,2.98,4
+Mbale,Coffee,2025-07,8100.0,-1.47,5
+Mbale,Coffee,2025-08,7818.0,-3.49,4
+Mbale,Coffee,2025-09,8106.0,3.69,4
+Mbale,Coffee,2025-10,8033.0,-0.9,5
+Mbale,Coffee,2025-11,7949.0,-1.05,4
+Mbale,Coffee,2025-12,8696.0,9.4,4
+Mbarara,Coffee,2025-01,9238.0,,5
+Mbarara,Coffee,2025-02,9670.0,4.68,4
+Mbarara,Coffee,2025-03,9594.0,-0.79,4
+Mbarara,Coffee,2025-04,9388.0,-2.14,5
+Mbarara,Coffee,2025-05,8209.0,-12.56,4
+Mbarara,Coffee,2025-06,9800.0,19.39,4
+Mbarara,Coffee,2025-07,9334.0,-4.75,5
+Mbarara,Coffee,2025-08,8946.0,-4.16,4
+Mbarara,Coffee,2025-09,9390.0,4.96,4
+Mbarara,Coffee,2025-10,8626.0,-8.13,5
+Mbarara,Coffee,2025-11,9277.0,7.54,4
+Mbarara,Coffee,2025-12,9208.0,-0.75,4
+Wakiso,Coffee,2025-01,10185.0,,5
+Wakiso,Coffee,2025-02,10172.0,-0.13,4
+Wakiso,Coffee,2025-03,9560.0,-6.02,4
+Wakiso,Coffee,2025-04,10018.0,4.79,5
+Wakiso,Coffee,2025-05,9647.0,-3.71,4
+Wakiso,Coffee,2025-06,10916.0,13.16,4
+Wakiso,Coffee,2025-07,9048.0,-17.11,5
+Wakiso,Coffee,2025-08,10299.0,13.83,4
+Wakiso,Coffee,2025-09,9222.0,-10.46,4
+Wakiso,Coffee,2025-10,9376.0,1.67,5
+Wakiso,Coffee,2025-11,10955.0,16.84,4
+Wakiso,Coffee,2025-12,9105.0,-16.89,4
+Gulu,Groundnuts,2025-01,4645.0,,5
+Gulu,Groundnuts,2025-02,5089.0,9.56,4
+Gulu,Groundnuts,2025-03,4743.0,-6.8,4
+Gulu,Groundnuts,2025-04,4277.0,-9.84,5
+Gulu,Groundnuts,2025-05,4619.0,8.01,4
+Gulu,Groundnuts,2025-06,4392.0,-4.92,4
+Gulu,Groundnuts,2025-07,4630.0,5.43,5
+Gulu,Groundnuts,2025-08,4461.0,-3.65,4
+Gulu,Groundnuts,2025-09,4698.0,5.3,4
+Gulu,Groundnuts,2025-10,4674.0,-0.5,5
+Gulu,Groundnuts,2025-11,4791.0,2.5,4
+Gulu,Groundnuts,2025-12,4975.0,3.84,4
+Masaka,Groundnuts,2025-01,4282.0,,3
+Masaka,Groundnuts,2025-02,3886.0,-9.24,4
+Masaka,Groundnuts,2025-03,4147.0,6.71,4
+Masaka,Groundnuts,2025-04,4225.0,1.89,5
+Masaka,Groundnuts,2025-05,3873.0,-8.34,4
+Masaka,Groundnuts,2025-06,4162.0,7.47,4
+Masaka,Groundnuts,2025-07,4396.0,5.61,5
+Masaka,Groundnuts,2025-08,4403.0,0.16,4
+Masaka,Groundnuts,2025-09,4047.0,-8.09,4
+Masaka,Groundnuts,2025-10,4043.0,-0.08,5
+Masaka,Groundnuts,2025-11,4011.0,-0.8,4
+Masaka,Groundnuts,2025-12,4446.0,10.83,4
+Mbale,Groundnuts,2025-01,3814.0,,5
+Mbale,Groundnuts,2025-02,3777.0,-0.98,4
+Mbale,Groundnuts,2025-03,3845.0,1.81,4
+Mbale,Groundnuts,2025-04,4051.0,5.36,5
+Mbale,Groundnuts,2025-05,4013.0,-0.94,4
+Mbale,Groundnuts,2025-06,3692.0,-8.0,4
+Mbale,Groundnuts,2025-07,4137.0,12.05,5
+Mbale,Groundnuts,2025-08,4144.0,0.17,4
+Mbale,Groundnuts,2025-09,4164.0,0.48,4
+Mbale,Groundnuts,2025-10,3870.0,-7.05,5
+Mbale,Groundnuts,2025-11,4191.0,8.29,4
+Mbale,Groundnuts,2025-12,4034.0,-3.75,4
+Mbarara,Groundnuts,2025-01,4668.0,,5
+Mbarara,Groundnuts,2025-02,4265.0,-8.64,4
+Mbarara,Groundnuts,2025-03,4485.0,5.16,4
+Mbarara,Groundnuts,2025-04,4566.0,1.82,5
+Mbarara,Groundnuts,2025-05,4283.0,-6.21,4
+Mbarara,Groundnuts,2025-06,4344.0,1.43,4
+Mbarara,Groundnuts,2025-07,4345.0,0.03,5
+Mbarara,Groundnuts,2025-08,4391.0,1.06,4
+Mbarara,Groundnuts,2025-09,4473.0,1.87,4
+Mbarara,Groundnuts,2025-10,4052.0,-9.43,5
+Mbarara,Groundnuts,2025-11,4444.0,9.68,4
+Mbarara,Groundnuts,2025-12,4653.0,4.7,4
+Wakiso,Groundnuts,2025-01,4667.0,,5
+Wakiso,Groundnuts,2025-02,4809.0,3.03,4
+Wakiso,Groundnuts,2025-03,4682.0,-2.64,4
+Wakiso,Groundnuts,2025-04,5011.0,7.02,5
+Wakiso,Groundnuts,2025-05,4541.0,-9.38,4
+Wakiso,Groundnuts,2025-06,4799.0,5.69,4
+Wakiso,Groundnuts,2025-07,4512.0,-5.98,5
+Wakiso,Groundnuts,2025-08,4533.0,0.47,4
+Wakiso,Groundnuts,2025-09,4921.0,8.55,4
+Wakiso,Groundnuts,2025-10,4804.0,-2.36,5
+Wakiso,Groundnuts,2025-11,4585.0,-4.57,4
+Wakiso,Groundnuts,2025-12,4531.0,-1.17,4
+Gulu,Maize,2025-01,1513.0,,5
+Gulu,Maize,2025-02,1455.0,-3.86,4
+Gulu,Maize,2025-03,1217.0,-16.34,4
+Gulu,Maize,2025-04,1440.0,18.33,5
+Gulu,Maize,2025-05,1333.0,-7.46,4
+Gulu,Maize,2025-06,1543.0,15.72,4
+Gulu,Maize,2025-07,1419.0,-7.99,5
+Gulu,Maize,2025-08,1396.0,-1.62,4
+Gulu,Maize,2025-09,1415.0,1.34,4
+Gulu,Maize,2025-10,1440.0,1.74,5
+Gulu,Maize,2025-11,1360.0,-5.51,4
+Gulu,Maize,2025-12,1448.0,6.41,4
+Masaka,Maize,2025-01,1278.0,,5
+Masaka,Maize,2025-02,1347.0,5.38,4
+Masaka,Maize,2025-03,1206.0,-10.49,4
+Masaka,Maize,2025-04,1236.0,2.55,5
+Masaka,Maize,2025-05,1244.0,0.59,4
+Masaka,Maize,2025-06,1224.0,-1.55,4
+Masaka,Maize,2025-07,1277.0,4.31,5
+Masaka,Maize,2025-08,1198.0,-6.23,4
+Masaka,Maize,2025-09,1244.0,3.86,4
+Masaka,Maize,2025-10,1196.0,-3.86,5
+Masaka,Maize,2025-11,1281.0,7.1,4
+Masaka,Maize,2025-12,1208.0,-5.68,4
+Mbale,Maize,2025-01,1163.0,,5
+Mbale,Maize,2025-02,1156.0,-0.61,4
+Mbale,Maize,2025-03,1099.0,-4.91,4
+Mbale,Maize,2025-04,1170.0,6.47,5
+Mbale,Maize,2025-05,1097.0,-6.22,4
+Mbale,Maize,2025-06,1179.0,7.47,4
+Mbale,Maize,2025-07,1198.0,1.58,5
+Mbale,Maize,2025-08,1124.0,-6.15,4
+Mbale,Maize,2025-09,1203.0,7.05,4
+Mbale,Maize,2025-10,1141.0,-5.19,5
+Mbale,Maize,2025-11,1196.0,4.82,4
+Mbale,Maize,2025-12,1045.0,-12.59,4
+Mbarara,Maize,2025-01,1393.0,,5
+Mbarara,Maize,2025-02,1260.0,-9.53,4
+Mbarara,Maize,2025-03,1343.0,6.59,4
+Mbarara,Maize,2025-04,1370.0,1.96,5
+Mbarara,Maize,2025-05,1407.0,2.75,4
+Mbarara,Maize,2025-06,1212.0,-13.91,4
+Mbarara,Maize,2025-07,1336.0,10.28,5
+Mbarara,Maize,2025-08,1339.0,0.19,4
+Mbarara,Maize,2025-09,1177.0,-12.1,4
+Mbarara,Maize,2025-10,1206.0,2.49,5
+Mbarara,Maize,2025-11,1348.0,11.81,4
+Mbarara,Maize,2025-12,1432.0,6.17,4
+Wakiso,Maize,2025-01,1316.0,,5
+Wakiso,Maize,2025-02,1428.0,8.51,4
+Wakiso,Maize,2025-03,1448.0,1.37,4
+Wakiso,Maize,2025-04,1504.0,3.88,5
+Wakiso,Maize,2025-05,1301.0,-13.49,4
+Wakiso,Maize,2025-06,1286.0,-1.17,4
+Wakiso,Maize,2025-07,1461.0,13.62,5
+Wakiso,Maize,2025-08,1335.0,-8.63,4
+Wakiso,Maize,2025-09,1350.0,1.14,4
+Wakiso,Maize,2025-10,1394.0,3.29,5
+Wakiso,Maize,2025-11,1350.0,-3.15,4
+Wakiso,Maize,2025-12,1398.0,3.5,4
+Gulu,Rice,2025-01,3760.0,,5
+Gulu,Rice,2025-02,3656.0,-2.76,4
+Gulu,Rice,2025-03,3784.0,3.48,4
+Gulu,Rice,2025-04,3728.0,-1.48,5
+Gulu,Rice,2025-05,3742.0,0.38,4
+Gulu,Rice,2025-06,3330.0,-11.0,4
+Gulu,Rice,2025-07,3641.0,9.35,5
+Gulu,Rice,2025-08,3806.0,4.53,4
+Gulu,Rice,2025-09,3980.0,4.58,4
+Gulu,Rice,2025-10,3738.0,-6.08,5
+Gulu,Rice,2025-11,3349.0,-10.42,4
+Gulu,Rice,2025-12,3768.0,12.52,4
+Masaka,Rice,2025-01,3198.0,,5
+Masaka,Rice,2025-02,3589.0,12.24,4
+Masaka,Rice,2025-03,3515.0,-2.06,4
+Masaka,Rice,2025-04,3552.0,1.05,5
+Masaka,Rice,2025-05,3564.0,0.34,4
+Masaka,Rice,2025-06,3229.0,-9.41,4
+Masaka,Rice,2025-07,3137.0,-2.83,5
+Masaka,Rice,2025-08,3217.0,2.53,4
+Masaka,Rice,2025-09,3138.0,-2.46,4
+Masaka,Rice,2025-10,3340.0,6.47,5
+Masaka,Rice,2025-11,3242.0,-2.95,4
+Masaka,Rice,2025-12,3112.0,-4.01,4
+Mbale,Rice,2025-01,3366.0,,5
+Mbale,Rice,2025-02,3098.0,-7.96,4
+Mbale,Rice,2025-03,3238.0,4.54,4
+Mbale,Rice,2025-04,3206.0,-0.99,5
+Mbale,Rice,2025-05,2990.0,-6.76,4
+Mbale,Rice,2025-06,2981.0,-0.29,4
+Mbale,Rice,2025-07,3295.0,10.56,5
+Mbale,Rice,2025-08,2846.0,-13.63,4
+Mbale,Rice,2025-09,3173.0,11.47,4
+Mbale,Rice,2025-10,3088.0,-2.66,5
+Mbale,Rice,2025-11,3178.0,2.9,4
+Mbale,Rice,2025-12,3149.0,-0.91,4
+Mbarara,Rice,2025-01,3357.0,,5
+Mbarara,Rice,2025-02,3481.0,3.68,4
+Mbarara,Rice,2025-03,3300.0,-5.18,4
+Mbarara,Rice,2025-04,3523.0,6.74,5
+Mbarara,Rice,2025-05,3573.0,1.44,4
+Mbarara,Rice,2025-06,3286.0,-8.04,4
+Mbarara,Rice,2025-07,3258.0,-0.85,5
+Mbarara,Rice,2025-08,3374.0,3.55,4
+Mbarara,Rice,2025-09,3514.0,4.17,4
+Mbarara,Rice,2025-10,3411.0,-2.93,5
+Mbarara,Rice,2025-11,3166.0,-7.19,4
+Mbarara,Rice,2025-12,3487.0,10.12,4
+Wakiso,Rice,2025-01,3683.0,,5
+Wakiso,Rice,2025-02,4009.0,8.86,4
+Wakiso,Rice,2025-03,3530.0,-11.96,4
+Wakiso,Rice,2025-04,3872.0,9.71,5
+Wakiso,Rice,2025-05,3763.0,-2.82,4
+Wakiso,Rice,2025-06,3586.0,-4.72,4
+Wakiso,Rice,2025-07,3877.0,8.14,5
+Wakiso,Rice,2025-08,3630.0,-6.39,4
+Wakiso,Rice,2025-09,4202.0,15.77,4
+Wakiso,Rice,2025-10,3894.0,-7.32,5
+Wakiso,Rice,2025-11,3605.0,-7.42,4
+Wakiso,Rice,2025-12,3707.0,2.82,4
+Gulu,Sweet potatoes,2025-01,980.0,,5
+Gulu,Sweet potatoes,2025-02,934.0,-4.67,4
+Gulu,Sweet potatoes,2025-03,892.0,-4.52,4
+Gulu,Sweet potatoes,2025-04,873.0,-2.15,5
+Gulu,Sweet potatoes,2025-05,919.0,5.24,4
+Gulu,Sweet potatoes,2025-06,909.0,-1.01,4
+Gulu,Sweet potatoes,2025-07,914.0,0.52,5
+Gulu,Sweet potatoes,2025-08,855.0,-6.48,4
+Gulu,Sweet potatoes,2025-09,895.0,4.74,4
+Gulu,Sweet potatoes,2025-10,951.0,6.25,5
+Gulu,Sweet potatoes,2025-11,844.0,-11.32,4
+Gulu,Sweet potatoes,2025-12,921.0,9.19,4
+Masaka,Sweet potatoes,2025-01,806.0,,5
+Masaka,Sweet potatoes,2025-02,768.0,-4.8,4
+Masaka,Sweet potatoes,2025-03,832.0,8.37,4
+Masaka,Sweet potatoes,2025-04,839.0,0.9,5
+Masaka,Sweet potatoes,2025-05,767.0,-8.6,4
+Masaka,Sweet potatoes,2025-06,796.0,3.75,4
+Masaka,Sweet potatoes,2025-07,816.0,2.52,5
+Masaka,Sweet potatoes,2025-08,832.0,2.02,4
+Masaka,Sweet potatoes,2025-09,836.0,0.48,4
+Masaka,Sweet potatoes,2025-10,802.0,-4.14,5
+Masaka,Sweet potatoes,2025-11,804.0,0.24,4
+Masaka,Sweet potatoes,2025-12,789.0,-1.84,4
+Mbale,Sweet potatoes,2025-01,808.0,,5
+Mbale,Sweet potatoes,2025-02,826.0,2.19,4
+Mbale,Sweet potatoes,2025-03,735.0,-10.96,4
+Mbale,Sweet potatoes,2025-04,781.0,6.2,5
+Mbale,Sweet potatoes,2025-05,772.0,-1.13,4
+Mbale,Sweet potatoes,2025-06,815.0,5.64,4
+Mbale,Sweet potatoes,2025-07,799.0,-1.94,5
+Mbale,Sweet potatoes,2025-08,809.0,1.23,4
+Mbale,Sweet potatoes,2025-09,838.0,3.58,4
+Mbale,Sweet potatoes,2025-10,788.0,-5.99,5
+Mbale,Sweet potatoes,2025-11,765.0,-2.89,4
+Mbale,Sweet potatoes,2025-12,821.0,7.32,4
+Mbarara,Sweet potatoes,2025-01,833.0,,5
+Mbarara,Sweet potatoes,2025-02,845.0,1.49,4
+Mbarara,Sweet potatoes,2025-03,798.0,-5.62,4
+Mbarara,Sweet potatoes,2025-04,909.0,14.03,5
+Mbarara,Sweet potatoes,2025-05,798.0,-12.25,4
+Mbarara,Sweet potatoes,2025-06,914.0,14.57,4
+Mbarara,Sweet potatoes,2025-07,872.0,-4.64,5
+Mbarara,Sweet potatoes,2025-08,808.0,-7.35,4
+Mbarara,Sweet potatoes,2025-09,904.0,11.95,4
+Mbarara,Sweet potatoes,2025-10,852.0,-5.82,5
+Mbarara,Sweet potatoes,2025-11,870.0,2.1,4
+Mbarara,Sweet potatoes,2025-12,814.0,-6.38,4
+Wakiso,Sweet potatoes,2025-01,858.0,,5
+Wakiso,Sweet potatoes,2025-02,932.0,8.63,4
+Wakiso,Sweet potatoes,2025-03,1047.0,12.26,4
+Wakiso,Sweet potatoes,2025-04,886.0,-15.36,5
+Wakiso,Sweet potatoes,2025-05,815.0,-8.05,4
+Wakiso,Sweet potatoes,2025-06,1027.0,26.12,4
+Wakiso,Sweet potatoes,2025-07,920.0,-10.48,5
+Wakiso,Sweet potatoes,2025-08,881.0,-4.22,4
+Wakiso,Sweet potatoes,2025-09,970.0,10.16,4
+Wakiso,Sweet potatoes,2025-10,902.0,-7.05,5
+Wakiso,Sweet potatoes,2025-11,940.0,4.18,4
+Wakiso,Sweet potatoes,2025-12,949.0,0.96,4

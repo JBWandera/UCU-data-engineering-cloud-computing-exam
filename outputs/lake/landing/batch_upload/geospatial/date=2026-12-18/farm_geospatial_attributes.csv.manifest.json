@@ -1,0 +1,8 @@
+{
+  "key": "batch_upload/geospatial/date=2026-12-18/farm_geospatial_attributes.csv",
+  "bytes": 39118,
+  "records": 579,
+  "sha256": "3477a97b5c0b537e49d75b2861c4f9e4adcce704f163cd5f2cac1412805b26fe",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "channel": "gis_batch"
+}

@@ -1,0 +1,41 @@
+district_name,crop_name,year_month,avg_price_ugx_kg,mom_change_pct,n_obs,national_avg,vs_national_pct,status
+Gulu,Banana,2025-12,864.0,8.72,4,791.0,9.2,normal
+Masaka,Banana,2025-12,755.0,4.86,4,791.0,-4.6,normal
+Mbale,Banana,2025-12,716.0,8.16,4,791.0,-9.5,normal
+Mbarara,Banana,2025-12,759.0,-5.98,4,791.0,-4.0,normal
+Wakiso,Banana,2025-12,863.0,0.26,4,791.0,9.1,normal
+Gulu,Beans,2025-12,2983.0,-5.96,4,2932.0,1.7,normal
+Masaka,Beans,2025-12,3018.0,-0.13,4,2932.0,2.9,normal
+Mbale,Beans,2025-12,2741.0,9.76,4,2932.0,-6.5,normal
+Mbarara,Beans,2025-12,2844.0,-10.57,4,2932.0,-3.0,ALERT price down
+Wakiso,Beans,2025-12,3073.0,-12.97,4,2932.0,4.8,ALERT price down
+Gulu,Cassava,2025-12,968.0,-9.96,4,985.0,-1.7,normal
+Masaka,Cassava,2025-12,972.0,5.91,4,985.0,-1.3,normal
+Mbale,Cassava,2025-12,839.0,-13.33,4,985.0,-14.8,ALERT price down
+Mbarara,Cassava,2025-12,1029.0,-4.79,4,985.0,4.5,normal
+Wakiso,Cassava,2025-12,1119.0,9.62,4,985.0,13.6,normal
+Gulu,Coffee,2025-12,9752.0,1.77,4,9147.0,6.6,normal
+Masaka,Coffee,2025-12,8973.0,4.7,4,9147.0,-1.9,normal
+Mbale,Coffee,2025-12,8696.0,9.4,4,9147.0,-4.9,normal
+Mbarara,Coffee,2025-12,9208.0,-0.75,4,9147.0,0.7,normal
+Wakiso,Coffee,2025-12,9105.0,-16.89,4,9147.0,-0.5,ALERT price down
+Gulu,Groundnuts,2025-12,4975.0,3.84,4,4528.0,9.9,normal
+Masaka,Groundnuts,2025-12,4446.0,10.83,4,4528.0,-1.8,ALERT price up
+Mbale,Groundnuts,2025-12,4034.0,-3.75,4,4528.0,-10.9,normal
+Mbarara,Groundnuts,2025-12,4653.0,4.7,4,4528.0,2.8,normal
+Wakiso,Groundnuts,2025-12,4531.0,-1.17,4,4528.0,0.1,normal
+Gulu,Maize,2025-12,1448.0,6.41,4,1306.0,10.9,normal
+Masaka,Maize,2025-12,1208.0,-5.68,4,1306.0,-7.5,normal
+Mbale,Maize,2025-12,1045.0,-12.59,4,1306.0,-20.0,ALERT price down
+Mbarara,Maize,2025-12,1432.0,6.17,4,1306.0,9.6,normal
+Wakiso,Maize,2025-12,1398.0,3.5,4,1306.0,7.0,normal
+Gulu,Rice,2025-12,3768.0,12.52,4,3445.0,9.4,ALERT price up
+Masaka,Rice,2025-12,3112.0,-4.01,4,3445.0,-9.7,normal
+Mbale,Rice,2025-12,3149.0,-0.91,4,3445.0,-8.6,normal
+Mbarara,Rice,2025-12,3487.0,10.12,4,3445.0,1.2,ALERT price up
+Wakiso,Rice,2025-12,3707.0,2.82,4,3445.0,7.6,normal
+Gulu,Sweet potatoes,2025-12,921.0,9.19,4,859.0,7.2,normal
+Masaka,Sweet potatoes,2025-12,789.0,-1.84,4,859.0,-8.1,normal
+Mbale,Sweet potatoes,2025-12,821.0,7.32,4,859.0,-4.4,normal
+Mbarara,Sweet potatoes,2025-12,814.0,-6.38,4,859.0,-5.2,normal
+Wakiso,Sweet potatoes,2025-12,949.0,0.96,4,859.0,10.5,normal

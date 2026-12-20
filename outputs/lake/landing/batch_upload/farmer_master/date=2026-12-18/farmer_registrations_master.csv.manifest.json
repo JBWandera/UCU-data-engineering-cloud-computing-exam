@@ -1,0 +1,8 @@
+{
+  "key": "batch_upload/farmer_master/date=2026-12-18/farmer_registrations_master.csv",
+  "bytes": 47441,
+  "records": 500,
+  "sha256": "7713fa9753d3262feda006149d1c22685c0fd356c4098293a7a5205107e00013",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "channel": "district_csv_upload"
+}

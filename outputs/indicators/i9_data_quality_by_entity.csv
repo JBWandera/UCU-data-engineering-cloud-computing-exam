@@ -1,0 +1,6 @@
+entity,action,issues,records
+farmer,fix,4,4
+market_price,reject,3,3
+production,reject,2,2
+production,warn,494,441
+weather,nullify,2,2

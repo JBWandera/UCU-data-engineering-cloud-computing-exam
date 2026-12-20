@@ -1,0 +1,95 @@
+test_changed_record_gets_new_version (test_pipeline.TestEdgeSync) ... ok
+test_record_survives_offline_and_resend_is_idempotent (test_pipeline.TestEdgeSync) ... ok
+2026-12-18 11:19:50,318 INFO naro.pipeline: offline sync:
+district_id  captured  pending_at_start  attempts  failed_no_signal  lost_acks  rows_uploaded  rounds_to_clear  still_pending  duplicate_rows_sent  p_connect
+       D001       321                 0         0                 0          0              0                0              0                    0       0.80
+       D002       306                 0         0                 0          0              0                0              0                    0       0.75
+       D003       316                 0         0                 0          0              0                0              0                    0       0.50
+       D004       321                 0         0                 0          0              0                0              0                    0       0.40
+       D005       328                 0         0                 0          0              0                0              0                    0       0.95
+2026-12-18 11:19:50,520 INFO naro.pipeline: batch files landed:
+          entity                                                                      object  records             channel
+   farmer_master  batch_upload/farmer_master/date=2026-12-18/farmer_registrations_master.csv      500 district_csv_upload
+            farm                                 batch_upload/farm/date=2026-12-18/farms.csv      579 district_csv_upload
+      production        batch_upload/production/date=2026-12-18/district_crop_production.csv     1145 district_csv_upload
+      geospatial      batch_upload/geospatial/date=2026-12-18/farm_geospatial_attributes.csv      579           gis_batch
+market_price_csv batch_upload/market_price_csv/date=2026-12-18/market_prices_csv_channel.csv      988  officer_csv_upload
+2026-12-18 11:19:50,546 WARNING naro.ingest: weather API error (503 Service Unavailable), retry 1 in 0.5s
+2026-12-18 11:19:50,557 INFO naro.pipeline: weather pull: {'since': '2025-12-25', 'pages': 0, 'observations': 0, 'retries': 1, 'api_calls': 2, 'new_watermark': '2025-12-25'}
+2026-12-18 11:19:52,907 INFO naro.pipeline: bronze: {'objects_ok': 49, 'objects_rejected': [], 'duplicates_removed': {'farm': 0, 'farmer_master': 0, 'geospatial': 0, 'market_price': 125, 'production': 0, 'farmer_registration': 75, 'weather': 0}, 'bronze_rows': {'farm': 579, 'farmer_master': 500, 'geospatial': 579, 'market_price': 2080, 'production': 1145, 'farmer_mobile': 500, 'weather': 180}}
+2026-12-18 11:19:53,537 INFO naro.pipeline: silver metrics: {"farmers": {"rows_in": {"mobile": 500, "register": 500}, "rows_out": 500, "quarantined": 0}, "farms": {"rows_in": 579, "rows_out": 579, "quarantined": 0}, "geospatial": {"rows_in": 579, "rows_out": 579, "quarantined": 0}, "production": {"rows_in": 1145, "rows_out": 1143, "quarantined": 2, "harvest_year_inconsistent": 302, "farm_season_over_area": 192}, "market_prices": {"rows_in": 2080, "rows_out": 2077, "quarantined": 3, "by_channel": {"Mobile form": 1092, "CSV upload": 988}}, "weather": {"rows_in": 180, "rows_out": 180, "quarantined": 0, "values_nullified": 2}}
+2026-12-18 11:19:53,543 INFO naro.pipeline: data quality summary:
+      entity rule_id  action                                                                                                     rule  rows_affected
+      farmer    FR02     fix      district_id must exist in the district reference; resolved from the district register when possible              1
+      farmer    FR03     fix               age must be between 18 and 100; resolved from the district register, otherwise set to NULL              1
+      farmer    FR04     fix          phone must be 10 digits starting 07; resolved from the district register, otherwise set to NULL              1
+      farmer    FR05     fix                                                                       name trimmed and put in title case              1
+market_price    MP01  reject                                                                 price date must be a valid calendar date              1
+market_price    MP02  reject                                                          price must be positive and below 100,000 UGX/kg              1
+market_price    MP03  reject                                                         district_id must exist in the district reference              1
+  production    PR01  reject                                                                 crop_id must exist in the crop reference              1
+  production    PR02  reject                                                                   planted area must be greater than zero              1
+  production    PR08    warn                             harvest year is earlier than the season year, or more than one year after it            302
+  production    PR09    warn total planted area for the farm and season exceeds farm area (possible intercropping or double counting)            192
+     weather    WE01 nullify                                                                   temperature must be between 5 and 45 C              1
+     weather    WE02 nullify                                                                    rainfall must be between 0 and 400 mm              1
+2026-12-18 11:19:54,427 INFO naro.pipeline: warehouse: {'rows_loaded': {'dim_district': 5, 'dim_crop': 8, 'dim_date': 1096, 'dim_season': 4, 'dim_farmer': 500, 'dim_farm': 579, 'fact_production': 1143, 'fact_market_price': 2077, 'fact_weather': 180}, 'fk_violations': 0}
+2026-12-18 11:19:54,628 INFO naro.pipeline: run 20261218T111950-5f3a5f finished in 4.5s
+test_every_planted_anomaly_is_caught (test_pipeline.TestEndToEnd) ... ok
+test_mobile_duplicates_removed (test_pipeline.TestEndToEnd) ... ok
+test_no_orphan_keys (test_pipeline.TestEndToEnd) ... ok
+test_no_raw_phone_in_warehouse (test_pipeline.TestEndToEnd) ... ok
+test_quarantined_rows_not_in_warehouse (test_pipeline.TestEndToEnd) ... ok
+test_reconciled_farmers_match_reference (test_pipeline.TestEndToEnd) ... ok
+test_rerun_is_idempotent (test_pipeline.TestEndToEnd) ... 2026-12-18 11:19:54,997 INFO naro.pipeline: offline sync:
+district_id  captured  pending_at_start  attempts  failed_no_signal  lost_acks  rows_uploaded  rounds_to_clear  still_pending  duplicate_rows_sent  p_connect
+       D001       321                 0         0                 0          0              0                0              0                    0       0.80
+       D002       306                 0         0                 0          0              0                0              0                    0       0.75
+       D003       316                 0         0                 0          0              0                0              0                    0       0.50
+       D004       321                 0         0                 0          0              0                0              0                    0       0.40
+       D005       328                 0         0                 0          0              0                0              0                    0       0.95
+2026-12-18 11:19:55,205 INFO naro.pipeline: batch files landed:
+          entity                                                                      object  records             channel
+   farmer_master  batch_upload/farmer_master/date=2026-12-18/farmer_registrations_master.csv      500 district_csv_upload
+            farm                                 batch_upload/farm/date=2026-12-18/farms.csv      579 district_csv_upload
+      production        batch_upload/production/date=2026-12-18/district_crop_production.csv     1145 district_csv_upload
+      geospatial      batch_upload/geospatial/date=2026-12-18/farm_geospatial_attributes.csv      579           gis_batch
+market_price_csv batch_upload/market_price_csv/date=2026-12-18/market_prices_csv_channel.csv      988  officer_csv_upload
+2026-12-18 11:19:55,229 WARNING naro.ingest: weather API error (503 Service Unavailable), retry 1 in 0.5s
+2026-12-18 11:19:55,240 INFO naro.pipeline: weather pull: {'since': '2025-12-25', 'pages': 0, 'observations': 0, 'retries': 1, 'api_calls': 2, 'new_watermark': '2025-12-25'}
+2026-12-18 11:19:57,619 INFO naro.pipeline: bronze: {'objects_ok': 49, 'objects_rejected': [], 'duplicates_removed': {'farm': 0, 'farmer_master': 0, 'geospatial': 0, 'market_price': 125, 'production': 0, 'farmer_registration': 75, 'weather': 0}, 'bronze_rows': {'farm': 579, 'farmer_master': 500, 'geospatial': 579, 'market_price': 2080, 'production': 1145, 'farmer_mobile': 500, 'weather': 180}}
+2026-12-18 11:19:58,226 INFO naro.pipeline: silver metrics: {"farmers": {"rows_in": {"mobile": 500, "register": 500}, "rows_out": 500, "quarantined": 0}, "farms": {"rows_in": 579, "rows_out": 579, "quarantined": 0}, "geospatial": {"rows_in": 579, "rows_out": 579, "quarantined": 0}, "production": {"rows_in": 1145, "rows_out": 1143, "quarantined": 2, "harvest_year_inconsistent": 302, "farm_season_over_area": 192}, "market_prices": {"rows_in": 2080, "rows_out": 2077, "quarantined": 3, "by_channel": {"Mobile form": 1092, "CSV upload": 988}}, "weather": {"rows_in": 180, "rows_out": 180, "quarantined": 0, "values_nullified": 2}}
+2026-12-18 11:19:58,232 INFO naro.pipeline: data quality summary:
+      entity rule_id  action                                                                                                     rule  rows_affected
+      farmer    FR02     fix      district_id must exist in the district reference; resolved from the district register when possible              1
+      farmer    FR03     fix               age must be between 18 and 100; resolved from the district register, otherwise set to NULL              1
+      farmer    FR04     fix          phone must be 10 digits starting 07; resolved from the district register, otherwise set to NULL              1
+      farmer    FR05     fix                                                                       name trimmed and put in title case              1
+market_price    MP01  reject                                                                 price date must be a valid calendar date              1
+market_price    MP02  reject                                                          price must be positive and below 100,000 UGX/kg              1
+market_price    MP03  reject                                                         district_id must exist in the district reference              1
+  production    PR01  reject                                                                 crop_id must exist in the crop reference              1
+  production    PR02  reject                                                                   planted area must be greater than zero              1
+  production    PR08    warn                             harvest year is earlier than the season year, or more than one year after it            302
+  production    PR09    warn total planted area for the farm and season exceeds farm area (possible intercropping or double counting)            192
+     weather    WE01 nullify                                                                   temperature must be between 5 and 45 C              1
+     weather    WE02 nullify                                                                    rainfall must be between 0 and 400 mm              1
+2026-12-18 11:19:59,060 INFO naro.pipeline: warehouse: {'rows_loaded': {'dim_district': 5, 'dim_crop': 8, 'dim_date': 1096, 'dim_season': 4, 'dim_farmer': 500, 'dim_farm': 579, 'fact_production': 1143, 'fact_market_price': 2077, 'fact_weather': 180}, 'fk_violations': 0}
+2026-12-18 11:19:59,241 INFO naro.pipeline: run 20261218T111954-245d3c finished in 4.5s
+ok
+test_rows_reconcile (test_pipeline.TestEndToEnd)
+rows in = rows loaded + rows quarantined, for every fact source. ... ok
+test_weighted_yield_matches_manual_calculation (test_pipeline.TestEndToEnd) ... ok
+test_checksum_detects_tampering (test_pipeline.TestStorage) ... ok
+test_gives_up_after_max_retries (test_pipeline.TestWeatherAPI) ... 2026-12-18 11:19:59,339 WARNING naro.ingest: weather API error (503 Service Unavailable), retry 1 in 0.5s
+2026-12-18 11:19:59,343 WARNING naro.ingest: weather API error (503 Service Unavailable), retry 2 in 1.1s
+2026-12-18 11:19:59,346 WARNING naro.ingest: weather API error (503 Service Unavailable), retry 3 in 2.1s
+ok
+test_incremental_filter (test_pipeline.TestWeatherAPI) ... ok
+test_retry_then_success (test_pipeline.TestWeatherAPI) ... 2026-12-18 11:19:59,364 WARNING naro.ingest: weather API error (503 Service Unavailable), retry 1 in 0.5s
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 9.322s
+
+OK

@@ -1,0 +1,8 @@
+{
+  "key": "batch_upload/production/date=2026-12-18/district_crop_production.csv",
+  "bytes": 90337,
+  "records": 1145,
+  "sha256": "da1b8e0f83f199092dd1141dcfc1c78c9214e9b7d2f976b8c94d09e52ab69512",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "channel": "district_csv_upload"
+}

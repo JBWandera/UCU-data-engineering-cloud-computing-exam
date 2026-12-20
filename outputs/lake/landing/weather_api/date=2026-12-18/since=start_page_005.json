@@ -1,0 +1,209 @@
+{
+ "source": "synthetic_weather_api",
+ "page": 5,
+ "page_size": 40,
+ "total": 180,
+ "observations": [
+  {
+   "observation_id": "W00033",
+   "district_id": "D001",
+   "observation_date": "2025-11-25",
+   "temperature_c": 26.0,
+   "rainfall_mm": 112.5,
+   "relative_humidity_pct": 54.5,
+   "wind_speed_kmh": 8.2,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00069",
+   "district_id": "D002",
+   "observation_date": "2025-11-25",
+   "temperature_c": 25.0,
+   "rainfall_mm": 139.1,
+   "relative_humidity_pct": 60.2,
+   "wind_speed_kmh": 9.4,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00105",
+   "district_id": "D003",
+   "observation_date": "2025-11-25",
+   "temperature_c": 27.2,
+   "rainfall_mm": 148.8,
+   "relative_humidity_pct": 81.8,
+   "wind_speed_kmh": 8.2,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00141",
+   "district_id": "D004",
+   "observation_date": "2025-11-25",
+   "temperature_c": 31.2,
+   "rainfall_mm": 117.2,
+   "relative_humidity_pct": 78.7,
+   "wind_speed_kmh": 7.0,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00177",
+   "district_id": "D005",
+   "observation_date": "2025-11-25",
+   "temperature_c": 28.2,
+   "rainfall_mm": 71.1,
+   "relative_humidity_pct": 57.2,
+   "wind_speed_kmh": 13.3,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00034",
+   "district_id": "D001",
+   "observation_date": "2025-12-05",
+   "temperature_c": 27.9,
+   "rainfall_mm": 18.4,
+   "relative_humidity_pct": 60.8,
+   "wind_speed_kmh": 12.6,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00070",
+   "district_id": "D002",
+   "observation_date": "2025-12-05",
+   "temperature_c": 23.8,
+   "rainfall_mm": 50.0,
+   "relative_humidity_pct": 70.7,
+   "wind_speed_kmh": 6.8,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00106",
+   "district_id": "D003",
+   "observation_date": "2025-12-05",
+   "temperature_c": 30.5,
+   "rainfall_mm": 96.5,
+   "relative_humidity_pct": 67.5,
+   "wind_speed_kmh": 10.9,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00142",
+   "district_id": "D004",
+   "observation_date": "2025-12-05",
+   "temperature_c": 26.2,
+   "rainfall_mm": 75.0,
+   "relative_humidity_pct": 49.6,
+   "wind_speed_kmh": 5.0,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00178",
+   "district_id": "D005",
+   "observation_date": "2025-12-05",
+   "temperature_c": 30.4,
+   "rainfall_mm": 0.0,
+   "relative_humidity_pct": 72.1,
+   "wind_speed_kmh": 7.7,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00035",
+   "district_id": "D001",
+   "observation_date": "2025-12-15",
+   "temperature_c": 26.4,
+   "rainfall_mm": 25.4,
+   "relative_humidity_pct": 78.1,
+   "wind_speed_kmh": 4.3,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00071",
+   "district_id": "D002",
+   "observation_date": "2025-12-15",
+   "temperature_c": 26.3,
+   "rainfall_mm": 47.8,
+   "relative_humidity_pct": 85.9,
+   "wind_speed_kmh": 4.3,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00107",
+   "district_id": "D003",
+   "observation_date": "2025-12-15",
+   "temperature_c": 29.7,
+   "rainfall_mm": 61.1,
+   "relative_humidity_pct": 60.4,
+   "wind_speed_kmh": 10.1,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00143",
+   "district_id": "D004",
+   "observation_date": "2025-12-15",
+   "temperature_c": 26.3,
+   "rainfall_mm": 0.0,
+   "relative_humidity_pct": 70.2,
+   "wind_speed_kmh": 13.0,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00179",
+   "district_id": "D005",
+   "observation_date": "2025-12-15",
+   "temperature_c": 27.8,
+   "rainfall_mm": 31.4,
+   "relative_humidity_pct": 69.6,
+   "wind_speed_kmh": 11.3,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00036",
+   "district_id": "D001",
+   "observation_date": "2025-12-25",
+   "temperature_c": 29.6,
+   "rainfall_mm": 50.7,
+   "relative_humidity_pct": 53.9,
+   "wind_speed_kmh": 8.6,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00072",
+   "district_id": "D002",
+   "observation_date": "2025-12-25",
+   "temperature_c": 21.1,
+   "rainfall_mm": 98.3,
+   "relative_humidity_pct": 68.5,
+   "wind_speed_kmh": 9.8,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00108",
+   "district_id": "D003",
+   "observation_date": "2025-12-25",
+   "temperature_c": 23.5,
+   "rainfall_mm": 71.5,
+   "relative_humidity_pct": 58.2,
+   "wind_speed_kmh": 1.9,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00144",
+   "district_id": "D004",
+   "observation_date": "2025-12-25",
+   "temperature_c": 26.6,
+   "rainfall_mm": 53.2,
+   "relative_humidity_pct": 78.3,
+   "wind_speed_kmh": 1.4,
+   "source": "synthetic_weather_api"
+  },
+  {
+   "observation_id": "W00180",
+   "district_id": "D005",
+   "observation_date": "2025-12-25",
+   "temperature_c": 27.3,
+   "rainfall_mm": 47.9,
+   "relative_humidity_pct": 66.4,
+   "wind_speed_kmh": 7.8,
+   "source": "synthetic_weather_api"
+  }
+ ],
+ "next_page": null
+}

@@ -1,0 +1,1 @@
+quarantine_reason,observation_id,district_id,observation_date,temperature_c,rainfall_mm,relative_humidity_pct,wind_speed_kmh,source,_source_object,_channel,_ingested_at

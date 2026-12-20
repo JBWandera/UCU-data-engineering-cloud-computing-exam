@@ -1,0 +1,6 @@
+district_id,captured,pending_at_start,attempts,failed_no_signal,lost_acks,rows_uploaded,rounds_to_clear,still_pending,duplicate_rows_sent,p_connect
+D001,321,321,8,1,0,321,8,0,0,0.8
+D002,306,306,11,3,1,356,11,0,50,0.75
+D003,316,316,20,13,0,316,20,0,0,0.5
+D004,321,321,37,29,1,371,37,0,50,0.4
+D005,328,328,9,0,2,428,9,0,100,0.95

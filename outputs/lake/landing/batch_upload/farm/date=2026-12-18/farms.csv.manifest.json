@@ -1,0 +1,8 @@
+{
+  "key": "batch_upload/farm/date=2026-12-18/farms.csv",
+  "bytes": 30868,
+  "records": 579,
+  "sha256": "2dc0eac6ed3e4baae8b5a0ee4918c47566ca48a2090a8a6f3656758282e819d2",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "channel": "district_csv_upload"
+}

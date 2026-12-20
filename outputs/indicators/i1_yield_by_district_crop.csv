@@ -1,0 +1,41 @@
+district_name,crop_name,records,weighted_yield_kg_ha,mean_farm_yield_kg_ha,area_ha
+Mbale,Banana,29,10586.6,10230.2,53.5
+Masaka,Banana,27,9532.2,9497.7,67.6
+Wakiso,Banana,34,9311.1,9079.8,72.5
+Mbarara,Banana,23,8582.0,8622.2,50.1
+Gulu,Banana,31,8142.1,7901.5,62.4
+Wakiso,Beans,30,919.0,905.5,52.1
+Mbale,Beans,28,907.9,903.8,50.8
+Masaka,Beans,27,902.9,938.7,65.5
+Mbarara,Beans,31,849.2,841.4,55.8
+Gulu,Beans,29,782.4,790.3,62.1
+Mbale,Cassava,32,9306.0,9200.2,57.7
+Masaka,Cassava,24,8852.6,8895.8,55.9
+Mbarara,Cassava,31,7774.7,7919.3,62.3
+Wakiso,Cassava,30,7666.4,8168.7,58.6
+Gulu,Cassava,28,6997.1,7166.4,60.3
+Masaka,Coffee,22,780.3,713.3,57.1
+Mbale,Coffee,25,739.6,764.9,50.8
+Wakiso,Coffee,29,690.8,665.1,70.5
+Mbarara,Coffee,22,643.6,631.1,47.8
+Gulu,Coffee,29,620.1,616.2,68.4
+Mbale,Groundnuts,27,883.4,865.2,52.7
+Wakiso,Groundnuts,27,819.6,822.9,54.6
+Masaka,Groundnuts,25,800.4,852.5,50.6
+Mbarara,Groundnuts,28,767.7,765.0,48.7
+Gulu,Groundnuts,36,722.7,733.6,85.3
+Masaka,Maize,28,1843.0,1787.3,60.7
+Mbale,Maize,25,1785.4,1767.3,52.3
+Mbarara,Maize,26,1734.3,1731.2,57.2
+Wakiso,Maize,31,1697.8,1703.3,70.4
+Gulu,Maize,31,1593.4,1570.1,67.3
+Mbale,Rice,26,2724.6,2726.4,47.7
+Masaka,Rice,27,2480.6,2513.8,66.6
+Wakiso,Rice,33,2294.7,2232.6,84.2
+Mbarara,Rice,38,2193.5,2209.8,93.1
+Gulu,Rice,31,2124.0,2043.0,67.4
+Mbale,Sweet potatoes,35,7277.6,7421.4,69.2
+Masaka,Sweet potatoes,33,7003.8,6978.8,72.4
+Mbarara,Sweet potatoes,34,6722.7,6643.5,89.1
+Gulu,Sweet potatoes,25,6068.6,5816.0,50.1
+Wakiso,Sweet potatoes,16,5783.7,5871.4,28.6

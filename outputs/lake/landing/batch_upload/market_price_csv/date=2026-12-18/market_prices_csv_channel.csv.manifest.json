@@ -1,0 +1,8 @@
+{
+  "key": "batch_upload/market_price_csv/date=2026-12-18/market_prices_csv_channel.csv",
+  "bytes": 64053,
+  "records": 988,
+  "sha256": "2d00216dce326332c5eb00280b2e7797b00b426a13dde1dd702877a913279b3c",
+  "written_at": "2026-12-20T19:59:39+00:00",
+  "channel": "officer_csv_upload"
+}

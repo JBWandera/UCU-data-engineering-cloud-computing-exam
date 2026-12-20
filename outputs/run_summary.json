@@ -1,0 +1,192 @@
+{
+  "run_id": "20261220T195939-911b0a",
+  "started_at": "2026-12-20T19:59:39+00:00",
+  "offline_sync": [
+    {
+      "district_id": "D001",
+      "captured": 321,
+      "pending_at_start": 321,
+      "attempts": 8,
+      "failed_no_signal": 1,
+      "lost_acks": 0,
+      "rows_uploaded": 321,
+      "rounds_to_clear": 8,
+      "still_pending": 0,
+      "duplicate_rows_sent": 0,
+      "p_connect": 0.8
+    },
+    {
+      "district_id": "D002",
+      "captured": 306,
+      "pending_at_start": 306,
+      "attempts": 11,
+      "failed_no_signal": 3,
+      "lost_acks": 1,
+      "rows_uploaded": 356,
+      "rounds_to_clear": 11,
+      "still_pending": 0,
+      "duplicate_rows_sent": 50,
+      "p_connect": 0.75
+    },
+    {
+      "district_id": "D003",
+      "captured": 316,
+      "pending_at_start": 316,
+      "attempts": 20,
+      "failed_no_signal": 13,
+      "lost_acks": 0,
+      "rows_uploaded": 316,
+      "rounds_to_clear": 20,
+      "still_pending": 0,
+      "duplicate_rows_sent": 0,
+      "p_connect": 0.5
+    },
+    {
+      "district_id": "D004",
+      "captured": 321,
+      "pending_at_start": 321,
+      "attempts": 37,
+      "failed_no_signal": 29,
+      "lost_acks": 1,
+      "rows_uploaded": 371,
+      "rounds_to_clear": 37,
+      "still_pending": 0,
+      "duplicate_rows_sent": 50,
+      "p_connect": 0.4
+    },
+    {
+      "district_id": "D005",
+      "captured": 328,
+      "pending_at_start": 328,
+      "attempts": 9,
+      "failed_no_signal": 0,
+      "lost_acks": 2,
+      "rows_uploaded": 428,
+      "rounds_to_clear": 9,
+      "still_pending": 0,
+      "duplicate_rows_sent": 100,
+      "p_connect": 0.95
+    }
+  ],
+  "weather_pull": {
+    "since": null,
+    "pages": 5,
+    "observations": 180,
+    "retries": 3,
+    "api_calls": 8,
+    "new_watermark": "2025-12-25"
+  },
+  "bronze": {
+    "objects_ok": 49,
+    "objects_rejected": [],
+    "duplicates_removed": {
+      "farm": 0,
+      "farmer_master": 0,
+      "geospatial": 0,
+      "market_price": 125,
+      "production": 0,
+      "farmer_registration": 75,
+      "weather": 0
+    },
+    "bronze_rows": {
+      "farm": 579,
+      "farmer_master": 500,
+      "geospatial": 579,
+      "market_price": 2080,
+      "production": 1145,
+      "farmer_mobile": 500,
+      "weather": 180
+    }
+  },
+  "silver": {
+    "farmers": {
+      "rows_in": {
+        "mobile": 500,
+        "register": 500
+      },
+      "rows_out": 500,
+      "quarantined": 0
+    },
+    "farms": {
+      "rows_in": 579,
+      "rows_out": 579,
+      "quarantined": 0
+    },
+    "geospatial": {
+      "rows_in": 579,
+      "rows_out": 579,
+      "quarantined": 0
+    },
+    "production": {
+      "rows_in": 1145,
+      "rows_out": 1143,
+      "quarantined": 2,
+      "harvest_year_inconsistent": 302,
+      "farm_season_over_area": 192
+    },
+    "market_prices": {
+      "rows_in": 2080,
+      "rows_out": 2077,
+      "quarantined": 3,
+      "by_channel": {
+        "Mobile form": 1092,
+        "CSV upload": 988
+      }
+    },
+    "weather": {
+      "rows_in": 180,
+      "rows_out": 180,
+      "quarantined": 0,
+      "values_nullified": 2
+    }
+  },
+  "warehouse": {
+    "rows_loaded": {
+      "dim_district": 5,
+      "dim_crop": 8,
+      "dim_date": 1096,
+      "dim_season": 4,
+      "dim_farmer": 500,
+      "dim_farm": 579,
+      "fact_production": 1143,
+      "fact_market_price": 2077,
+      "fact_weather": 180
+    },
+    "fk_violations": 0
+  },
+  "indicators": {
+    "i1_yield_by_district_crop": 40,
+    "i2_production_by_district_season": 160,
+    "i3_price_monthly_change": 480,
+    "i4_price_volatility": 40,
+    "i5_weather_monthly": 60,
+    "i6_season_rain_vs_yield": 80,
+    "i7_farmer_profile": 5,
+    "i8_yield_by_farming_system": 24,
+    "i9_data_quality_by_entity": 5
+  },
+  "dashboard": {
+    "html": "outputs/dashboard/naro_dashboard.html",
+    "figures": [
+      "fig01_yield_index_heatmap.png",
+      "fig02_production_by_district_season.png",
+      "fig03_price_trends.png",
+      "fig04_price_mom_change.png",
+      "fig05_price_volatility.png",
+      "fig06_weather_monthly.png",
+      "fig08_farmer_profile.png",
+      "fig09_data_quality_rules.png",
+      "fig10_offline_sync.png",
+      "fig07_rain_vs_yield.png",
+      "district_D001_Masaka.png",
+      "district_D002_Mbarara.png",
+      "district_D003_Mbale.png",
+      "district_D004_Gulu.png",
+      "district_D005_Wakiso.png"
+    ],
+    "rain_yield_r": -0.107,
+    "latest_price_month": "2025-12"
+  },
+  "finished_at": "2026-12-20T19:59:43+00:00",
+  "seconds": 3.79
+}

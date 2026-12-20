@@ -1,0 +1,41 @@
+crop_name,district_name,mean_price,min_price,max_price,cv_pct,weeks
+Banana,Wakiso,845.0,687.0,966.0,10.02,52
+Banana,Gulu,792.0,668.0,940.0,9.1,52
+Banana,Mbarara,757.0,627.0,881.0,8.62,52
+Banana,Masaka,723.0,604.0,836.0,9.32,52
+Banana,Mbale,683.0,578.0,794.0,9.63,52
+Beans,Wakiso,3323.0,2741.0,3846.0,9.26,52
+Beans,Gulu,3143.0,2667.0,3761.0,10.41,52
+Beans,Mbarara,3009.0,2515.0,3509.0,9.92,52
+Beans,Masaka,2876.0,2391.0,3337.0,9.4,52
+Beans,Mbale,2766.0,2304.0,3186.0,8.65,52
+Cassava,Wakiso,1064.0,885.0,1235.0,9.02,52
+Cassava,Gulu,1012.0,860.0,1183.0,9.99,52
+Cassava,Mbarara,987.0,809.0,1133.0,10.21,52
+Cassava,Masaka,931.0,765.0,1079.0,10.65,51
+Cassava,Mbale,902.0,737.0,1019.0,9.62,52
+Coffee,Wakiso,9858.0,8320.0,11629.0,10.14,52
+Coffee,Gulu,9587.0,8095.0,11393.0,9.2,52
+Coffee,Mbarara,9217.0,7653.0,10654.0,9.15,52
+Coffee,Masaka,8556.0,7293.0,10174.0,9.76,52
+Coffee,Mbale,8040.0,6874.0,9494.0,9.83,52
+Groundnuts,Wakiso,4703.0,3912.0,5509.0,9.36,52
+Groundnuts,Gulu,4658.0,3859.0,5328.0,9.44,52
+Groundnuts,Mbarara,4413.0,3580.0,5015.0,8.18,52
+Groundnuts,Masaka,4161.0,3401.0,4783.0,10.35,50
+Groundnuts,Mbale,3977.0,3232.0,4516.0,10.14,52
+Maize,Gulu,1418.0,1149.0,1610.0,9.74,52
+Maize,Wakiso,1384.0,1184.0,1650.0,11.17,52
+Maize,Mbarara,1319.0,1091.0,1509.0,9.55,52
+Maize,Masaka,1245.0,1027.0,1440.0,9.72,52
+Maize,Mbale,1149.0,971.0,1344.0,9.71,52
+Rice,Wakiso,3784.0,3139.0,4380.0,10.0,52
+Rice,Gulu,3692.0,3051.0,4275.0,10.39,52
+Rice,Mbarara,3394.0,2876.0,3945.0,9.69,52
+Rice,Masaka,3318.0,2732.0,3831.0,10.34,52
+Rice,Mbale,3142.0,2585.0,3614.0,10.14,52
+Sweet potatoes,Wakiso,924.0,783.0,1090.0,10.47,52
+Sweet potatoes,Gulu,909.0,767.0,1072.0,10.09,52
+Sweet potatoes,Mbarara,852.0,718.0,1008.0,10.37,52
+Sweet potatoes,Masaka,808.0,681.0,952.0,9.76,52
+Sweet potatoes,Mbale,796.0,647.0,911.0,10.12,52
