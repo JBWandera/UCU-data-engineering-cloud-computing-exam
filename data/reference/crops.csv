@@ -1,0 +1,9 @@
+crop_id,crop_name,crop_category,production_unit
+C001,Maize,Grain,kg
+C002,Beans,Legume,kg
+C003,Cassava,Root and tuber,kg
+C004,Coffee,Cash crop,kg
+C005,Banana,Fruit,kg
+C006,Rice,Cereal,kg
+C007,Groundnuts,Legume,kg
+C008,Sweet potatoes,Root and tuber,kg

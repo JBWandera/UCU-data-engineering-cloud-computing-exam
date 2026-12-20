@@ -1,0 +1,6 @@
+district_id,district_name,centroid_latitude,centroid_longitude,region
+D001,Masaka,-0.3376,31.743,Central
+D002,Mbarara,-0.6072,30.6545,Western
+D003,Mbale,1.0644,34.1795,Eastern
+D004,Gulu,2.7746,32.299,Northern
+D005,Wakiso,0.4048,32.4594,Central

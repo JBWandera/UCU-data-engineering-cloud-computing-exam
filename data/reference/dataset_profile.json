@@ -1,0 +1,10 @@
+{
+  "farmers": 500,
+  "farms": 579,
+  "production_records": 1145,
+  "weather_observations": 180,
+  "market_price_records": 2080,
+  "geospatial_records": 579,
+  "districts": 5,
+  "crops": 8
+}

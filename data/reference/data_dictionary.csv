@@ -1,0 +1,12 @@
+table,field,description,notes
+farmers,farmer_id,Unique farmer identifier,F0001 etc.
+farmers,district_id,District where farmer is registered,Foreign key to districts
+farms,farm_id,Unique farm identifier,One farmer may own multiple farms
+farms,farm_area_ha,Farm area in hectares,Positive numeric value
+farm_geospatial,latitude/longitude,Approximate farm coordinates,Synthetic points near district centres
+weather,rainfall_mm,Rainfall observed in millimetres,Synthetic API observations
+market_prices,price_per_unit,Market price per kg,UGX/kg
+production,production_quantity_kg,Total harvested quantity,Kilograms
+production,yield_kg_per_ha,Production divided by planted area,Derived indicator
+all tables,district_id,District key,D001–D005
+all tables,crop_id,Crop key,C001–C008 where applicable
