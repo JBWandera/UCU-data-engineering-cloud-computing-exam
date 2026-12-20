@@ -1,0 +1,37 @@
+digraph dfd {
+  graph [rankdir=TB, fontname="Helvetica", fontsize=12, nodesep=0.3, ranksep=0.4, pad=0.2,
+];
+  node [fontname="Helvetica", fontsize=9.5, penwidth=1.1, color="#5b6b85"];
+  edge [color="#5b6b85", arrowsize=0.7, fontname="Helvetica", fontsize=8, fontcolor="#333333"];
+  { rank=same;
+    E1 [label="Field officers\n(5 districts)", shape=box, style=filled, fillcolor="#eef5ff"];
+    E2 [label="District\nproduction offices", shape=box, style=filled, fillcolor="#eef5ff"];
+    E3 [label="Weather API", shape=box, style=filled, fillcolor="#fff4ec"];
+    E4 [label="GIS / satellite\nprovider", shape=box, style=filled, fillcolor="#fff4ec"];
+  }
+  P1 [label="1.0 Capture offline\n(device outbox)", shape=circle, width=1.25, fixedsize=true, style=filled, fillcolor="#f3f0ff"];
+  P2 [label="2.0 Sync / upload\n(checksum, retry)", shape=circle, width=1.25, fixedsize=true, style=filled, fillcolor="#f3f0ff"];
+  P3 [label="3.0 Pull API\n(watermark,\nbackoff)", shape=circle, width=1.25, fixedsize=true, style=filled, fillcolor="#f3f0ff"];
+  D1 [label="D1 | Landing zone (raw)", shape=record, style=filled, fillcolor="#ecfaf5"];
+  P4 [label="4.0 Build bronze\n(verify, dedup,\nlineage)", shape=circle, width=1.3, fixedsize=true, style=filled, fillcolor="#fffbe6"];
+  D2 [label="D2 | Bronze tables", shape=record, style=filled, fillcolor="#ecfaf5"];
+  P5 [label="5.0 Validate,\nclean, reconcile", shape=circle, width=1.3, fixedsize=true, style=filled, fillcolor="#fffbe6"];
+  D3 [label="D3 | Silver (clean)", shape=record, style=filled, fillcolor="#ecfaf5"];
+  D4 [label="D4 | Quarantine + issue log", shape=record, style=filled, fillcolor="#fde8e8"];
+  P6 [label="6.0 Load star\nschema", shape=circle, width=1.2, fixedsize=true, style=filled, fillcolor="#fffbe6"];
+  D5 [label="D5 | Warehouse (PostgreSQL)", shape=record, style=filled, fillcolor="#d9f5ea"];
+  D6 [label="D6 | Restricted PII", shape=record, style=filled, fillcolor="#fde8e8"];
+  P7 [label="7.0 Compute\nindicators,\ndashboards", shape=circle, width=1.3, fixedsize=true, style=filled, fillcolor="#fdf0f5"];
+  E5 [label="Agricultural officers\n(district view)", shape=box, style=filled, fillcolor="#eef5ff"];
+  E6 [label="Policy makers\n(national view)", shape=box, style=filled, fillcolor="#eef5ff"];
+  E7 [label="Data stewards", shape=box, style=filled, fillcolor="#eef5ff"];
+
+  E1 -> P1 [label="farmer forms,\nmarket prices"]; P1 -> P2 [label="pending records"];
+  E2 -> P2 [label="production CSV,\nfarmer register"]; E4 -> P2 [label="coordinates,\nland attributes"];
+  E3 -> P3 [label="JSON pages"];
+  P2 -> D1 [label="JSONL / CSV + manifest"]; P3 -> D1;
+  P2 -> E1 [label="ack", style=dashed];
+  D1 -> P4; P4 -> D2; D2 -> P5; P5 -> D3; P5 -> D4; D3 -> P6; P6 -> D5; P6 -> D6;
+  D5 -> P7; P7 -> E5 [label="district KPIs,\nprice alerts"]; P7 -> E6 [label="national trends"];
+  D4 -> E7 [label="review and fix"]; E7 -> E2 [label="correction request", style=dashed];
+}
